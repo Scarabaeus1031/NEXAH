@@ -1,5 +1,7 @@
 # NEXAH — Research & Framework
 
+**Try it:** [Look Again](https://nexahedron.com/a0-human/start/A0_LOOK_AGAIN_PLAY.html) — choose a view and press LOOK to see how the same ring pattern appears as a wave, a bloom, or a sense of depth.
+
 [![NEXAH CI](https://github.com/Scarabaeus1031/NEXAH/actions/workflows/ci.yml/badge.svg)](https://github.com/Scarabaeus1031/NEXAH/actions/workflows/ci.yml)
 [![Public Experience](https://img.shields.io/badge/public_experience-nexah.de-0b2745)](https://nexah.de)
 [![Code License: Apache 2.0](https://img.shields.io/badge/code-Apache--2.0-b48738)](LICENSE)
@@ -58,6 +60,7 @@ decision, and STOP remain with the Human.
 | Inspect the Experience source | **[NEXAH-Experience](https://github.com/Scarabaeus1031/NEXAH-Experience)** — public presentation, Library, Living Atlas, Laboratory and Reading Spaces |
 | Understand the purpose and principles | **[Ecosystem Constitution v1.0](GOVERNANCE/ECOSYSTEM_CONSTITUTION.md)** · **[Governance Index](GOVERNANCE/README.md)** · **[NEXAH Manifesto](MANIFESTO.md)** |
 | Read the published specification | **[Orientation Language](ORIENTATION_LANGUAGE/README.md)** |
+| Try the Builder workshop | **[Scarabæus 1033](https://scarabaeus1033.net/)** — play arcade games, try interactive tools, and inspect how they are built. |
 | Use or develop the software | **[Orientation Kernel](nexah/README.md)** |
 | Inspect research and evidence | **[NEXAH Science Lab](https://github.com/Scarabaeus1031/NEXAH-Science-Lab)** · **[Evidence Atlas](docs/evidence/README.md)** · **[Research Portal](RESEARCH/README.md)** |
 | Explore Works, journeys, or editorial practice | **[Begin with THE ATLAS OF ATLASES](docs/library/atlas-of-atlases/README.md)** · **[Public Library on Are.na](https://www.are.na/nexah-scarabaeus1031/channels)** · **[Library Architecture & Registry](LIBRARY/README.md)** · **[Editorial Operating System](EDITORIAL_OPERATING_SYSTEM/README.md)** |
