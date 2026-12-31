@@ -1,5 +1,7 @@
 # NEXAH Manifesto
 
+*The Art of Orientation*
+
 **Understanding before action. Orientation before certainty.**
 
 ![NEXAH — The Orientation Laboratory](assets/readme/nexah-orientation-laboratory-hero.webp)
@@ -11,18 +13,31 @@
 
 ## NEXAH in One Sentence
 
-**NEXAH is a human-oriented, editorially governed, evidence-bound orientation
-infrastructure that connects heterogeneous representations, preserves their
-boundaries and provenance, and creates explainable paths between them for human
-judgment.**
+**NEXAH is a practice of orientation across culture, science, design and
+technology that helps people compare perspectives and judge what each
+reveals or leaves out.**
 
-It investigates whether recurring transition patterns can be compared across
+## Our Mission
+
+Knowledge and technology should serve life. Meaning, judgment and
+responsibility remain with people.
+
+When the same drawing appears to float after we add a shadow, what changed?
+The lines stayed in place. A new visual cue changed our sense of depth.
+We can trace that shift by returning to the original drawing and comparing
+the two views.
+
+NEXAH investigates whether recurring transition patterns can be compared across
 bounded representations of complex systems without collapsing them into a
 single explanation.
 
-In architectural terms:
+Its technical and editorial architecture supports this wider practice.
 
 > NEXAH is an evidence-bound orientation ecosystem.
+
+Editors identify the sources behind each view, describe the transformations
+and make the limits of each comparison explicit. Readers can trace a claim
+back to its evidence and see where interpretation begins.
 
 It brings research, visual inquiry, software, editorial structure, validation,
 and human judgment into one inspectable environment.
@@ -94,8 +109,10 @@ failures, missing information, and uncertainty must remain visible.
 
 ## The Orientation Laboratory
 
-NEXAH is best understood as a computational research laboratory for
-evidence-bound orientation.
+The computational research laboratory is one part of NEXAH. It investigates
+evidence-bound orientation through models, experiments and reproducible
+records. Artists, designers and readers explore the same questions through
+images, books and interactive tools.
 
 Its recurring movement is:
 

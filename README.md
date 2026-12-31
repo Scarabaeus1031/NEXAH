@@ -1,5 +1,9 @@
 # NEXAH — Research & Framework
 
+*The Art of Orientation* · [About NEXAH](https://nexah.de/about/) · [Manifesto](MANIFESTO.md)
+
+Knowledge and technology should serve life. Meaning, judgment and responsibility remain with people.
+
 **Try it:** [Look Again](https://nexahedron.com/a0-human/start/A0_LOOK_AGAIN_PLAY.html) — choose a view and press LOOK to see how the same ring pattern appears as a wave, a bloom, or a sense of depth.
 
 [![NEXAH CI](https://github.com/Scarabaeus1031/NEXAH/actions/workflows/ci.yml/badge.svg)](https://github.com/Scarabaeus1031/NEXAH/actions/workflows/ci.yml)
@@ -10,20 +14,18 @@ This repository preserves the research, framework, Orientation Language, experim
 
 **Public path:** [Discover NEXAH](https://nexah.de) · [Use the Visitor Guide](https://nexah.de/visitor-guide/) · [Inspect Science Lab](https://github.com/Scarabaeus1031/NEXAH-Science-Lab) · [Try NEXAHEDRON](https://nexahedron.com) · [Inspect ORION](https://github.com/Scarabaeus1031/NEXAH-ORION)
 
-**Three perspectives:** [Human](https://nexah.de/visitor-guide/) ·
-[Science](https://github.com/Scarabaeus1031/NEXAH-Science-Lab) ·
-[Builder](#choose-your-entry-point)
+## Three perspectives
 
-The Human entrance supports orientation and responsible choice; the Science
-entrance exposes questions, evidence, results and limits; the Builder entrance
-opens the Orientation Language, contracts, implementations and applications.
-They are complementary views into one ecosystem.
+- **[Human](https://nexah.de/visitor-guide/)** — Try a change of perspective and decide what it reveals.
+- **[Science](https://github.com/Scarabaeus1031/NEXAH-Science-Lab)** — Inspect the research questions, evidence and limits.
+- **[Builder](#choose-your-entry-point)** — Explore the Orientation Language, contracts, implementations and applications.
 
-It is not the public landing page, Science Lab, the ORION repository or the
-Human-facing Workspace. It is the framework, semantic and implementation home
-that connects those public responsibilities while preserving their boundaries.
+**Understanding before action. Orientation before certainty.**
 
-**Understanding before action.**
+This repository provides the language, models and tools that help people
+compare views, trace them back to their sources and understand the limits
+of each comparison. The public website, Science Lab, ORION and the Human
+workspace each have their own responsibilities.
 
 NEXAH is an **evidence-bound orientation ecosystem** for making relationships,
 limits, and possible transitions between bounded representations inspectable
@@ -53,6 +55,7 @@ decision, and STOP remain with the Human.
 
 | I want to… | Begin here |
 |---|---|
+| Understand the complete ecosystem | **[About NEXAH](https://nexah.de/about/)** — the public definition, identity hierarchy, source authorities and boundaries |
 | Enter the public Experience | **[nexah.de](https://nexah.de)** — the public entrance to NEXAH |
 | Understand the adopted cross-repository research architecture | **[Research & Ecosystem Architecture](ARCHITECTURE/NEXAH_RESEARCH_ECOSYSTEM_ARCHITECTURE.md)** — research questions, responsibilities, methodological rails and public interfaces |
 | Inspect the certified deterministic Core | **[NEXAH-ORION](https://github.com/Scarabaeus1031/NEXAH-ORION)** — structural representation, relations, navigation, orientation map and certified expression |
